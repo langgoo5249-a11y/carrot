@@ -840,7 +840,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(49)</sub></h2>
+<h2>模型、API 与算力 <sub>(50)</sub></h2>
 
 <table>
     <thead>
@@ -1092,7 +1092,12 @@
         <td width="180"><a href="https://faucet.openkey.cloud/">openkey.cloud</a></td>
         <td>😄Free ChatGPT API </td>
     </tr>
-    </tbody>
+        <tr>
+        <td align="center" width="48"><img src="https://www.google.com/s2/favicons?domain=tokenfind.cn&sz=64" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://tokenfind.cn/">AI算力站 TokenFind</a></td>
+        <td>AI API免费额度与价格对比导航，收录330+平台，对比后直达官网领取，不卖代充。</td>
+    </tr>
+</tbody>
 </table>
 
 [返回分类导航](#categories)
