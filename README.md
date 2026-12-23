@@ -1537,7 +1537,7 @@
 
 <a name="category-7"></a>
 
-<h2>音频、视频与数字人 <sub>(37)</sub></h2>
+<h2>音频、视频与数字人 <sub>(38)</sub></h2>
 
 <table>
     <thead>
@@ -1729,7 +1729,12 @@
         <td width="180"><a href="https://bibigpt.co/">BibiGPT</a></td>
         <td>一键总结音视频内容</td>
     </tr>
-    </tbody>
+        <tr>
+        <td align="center" width="48"><img src="https://www.google.com/s2/favicons?domain=vidtidy.cn&sz=64" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://vidtidy.cn/">净影VidTidy</a></td>
+        <td>AI去字幕去水印在线工具，支持高清修复、文案提取，提供API与远程MCP服务，注册送50积分。</td>
+    </tr>
+</tbody>
 </table>
 
 [返回分类导航](#categories)
